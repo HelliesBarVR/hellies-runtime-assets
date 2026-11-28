@@ -58,7 +58,7 @@
     },
 
     
-    "スウェク ミコ": {
+    "スウェク 八雲": {
       "role": "Seguridad",
       "problematic": false,
       "reasonShort": "",
@@ -121,6 +121,13 @@
       "reasonLong": ""
     },
 
+    "IrbisPuchi": {
+      "role": "Mesero",
+      "problematic": false,
+      "reasonShort": "",
+      "reasonLong": ""
+    },
+
 
 
 
@@ -147,18 +154,21 @@
     },
 
 
-
-
-    
-    
-  "IrbisPuchi": {
+    "brandonsub1": {
       "role": "VIP",
       "problematic": false,
       "reasonShort": "",
       "reasonLong": ""
     },
 
-    "brandonsub1": {
+    "Miku-Fran": {
+      "role": "VIP",
+      "problematic": false,
+      "reasonShort": "",
+      "reasonLong": ""
+    },
+
+    "Sofriitaa": {
       "role": "VIP",
       "problematic": false,
       "reasonShort": "",
